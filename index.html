@@ -1,57 +1,197 @@
- <!DOCTYPE html>
-<html>
-  <head>
-    
-    <title>Jacqueline</title>
-    <meta charset="utf-8" />
-	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Jacqueline Sapon Rodriguez · Computer Science at Stanford</title>
+  <meta name="description" content="Jacqueline Sapon Rodriguez is a Stanford computer science student (EE minor) interested in software engineering, robotics, and AI.">
+  <link rel="canonical" href="https://jacquelines11.github.io/">
+  <meta name="theme-color" content="#1d1015" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f1dde0" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jacqueline Sapon Rodriguez · Computer Science at Stanford">
+  <meta property="og:description" content="Jacqueline Sapon Rodriguez is a Stanford computer science student (EE minor) interested in software engineering, robotics, and AI.">
+  <meta property="og:url" content="https://jacquelines11.github.io/">
+  <meta property="og:image" content="https://jacquelines11.github.io/assets/img/jacqueline-640.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sapon-pixel-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
-
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-
-
-  </head>
-
-
-
-
-  
-  <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <!-- Top Navigation Menu -->
-  <div class="topnav">
-    <a href="#home" class="active"><3</a>
-    <!-- Navigation links (hidden by default) -->
-    <div id="myLinks">
-      <a href="portfolio.html">Portfolio</a>
-     
-      <a href="me.html">About Me</a>
-      <a href= "index.html">Homepage</a>
-      
-      <a href= "Certificates.html">Certificates</a>
+  <!-- Site header: the same block is repeated on every page. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Jacqueline Sapon Rodriguez, home">
+        <svg viewBox="0 0 7 6" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z"/></svg>
+        <span>JSR</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="assets/Jacqueline-Sapon-Rodriguez-Resume.pdf">Résumé</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-button nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-    <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
-    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-      <i class="fa fa-bars"></i>
-    </a>
-  </div>
+  </header>
 
-  
-  <body>
-    
-    <h1 align="center">❀ Jacqueline Sapon Rodriguez ❀</h1>.
-  <p>Here, you can learn more about me and explore my work. Use the menu button in the top right corner to navigate the site.</p>
-    <ul>
-        <li><strong>Portfolio:</strong> Discover a list of projects I’ve worked on, complete with links for you to explore.</li>
-        <li><strong>About Me:</strong> Get to know me better through my story and experiences.</li>
-        <li><strong>Certificates:</strong> Browse my achievements, including certifications in Fusion 360 and Java, as well as details about programs and activities I’ve participated in.</li>
-    </ul>
-    
-    
-  </body>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="container hero" aria-labelledby="name">
+      <figure class="hero-photo">
+        <picture>
+          <source type="image/webp" srcset="assets/img/jacqueline-320.webp 320w, assets/img/jacqueline-640.webp 640w" sizes="(min-width: 880px) 400px, 220px">
+          <img src="assets/img/jacqueline-640.jpg" srcset="assets/img/jacqueline-320.jpg 320w, assets/img/jacqueline-640.jpg 640w" sizes="(min-width: 880px) 400px, 220px" width="640" height="640" alt="Portrait of Jacqueline Sapon Rodriguez" fetchpriority="high">
+        </picture>
+      </figure>
+
+      <div class="hero-text">
+        <p class="eyebrow">Stanford University &middot; Computer Science, EE minor</p>
+
+        <h1 class="name" id="name">
+          <!-- Screen readers get the full name once; the typed letters are decorative. -->
+          <span class="visually-hidden">Jacqueline Sapon Rodriguez</span>
+          <span class="name-first" aria-hidden="true"><span class="typed"><span class="typed-ghost">Jacqueline</span><span class="typed-text" data-typed="Jacqueline">Jacqueline</span></span><span class="cursor"></span></span>
+          <span class="name-last" aria-hidden="true">Sapon Rodriguez</span>
+        </h1>
+
+        <p class="lede">I&rsquo;m a computer science student at Stanford, minoring in electrical engineering. I&rsquo;m happiest where software meets hardware: this past summer I wrote Rust for safety-critical robot firmware at Amazon Robotics.</p>
+
+        <ul class="tags" aria-label="Interests">
+          <li>Software engineering</li>
+          <li>Robotics</li>
+          <li>AI &amp; computer vision</li>
+          <li>Electrical engineering</li>
+        </ul>
+
+        <div class="button-row">
+          <a class="button button-primary" href="projects.html">See my projects <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="button button-ghost" href="#about">About me</a>
+          <a class="button button-ghost" href="assets/Jacqueline-Sapon-Rodriguez-Resume.pdf">Résumé <span class="visually-hidden">(PDF)</span></a>
+        </div>
+
+        <ul class="link-list">
+          <li><a href="mailto:saponrodriguezj@gmail.com">Email <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://github.com/jacquelines11" rel="noopener noreferrer">GitHub <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/jacqueline-sapon-rodriguez-a10903311" rel="noopener noreferrer">LinkedIn <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">About me</p>
+          <h2 class="section-title" id="about-title">Hi, I&rsquo;m Jacqueline</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="prose">
+            <p>I originally wanted to be an architect. A summer program at Rice University is where I realized that <strong>computer science is where my curiosity and creativity fit best</strong>, and I&rsquo;ve been exploring coding, robotics, and engineering ever since.</p>
+            <p>Today I&rsquo;m studying <strong>computer science at Stanford with a minor in electrical engineering</strong>. This past summer I joined the Proteus robotics safety firmware team at Amazon Robotics as an Amazon Future Engineer SDE intern, and since August I&rsquo;ve been researching how computer vision models hold up when real-world conditions degrade.</p>
+            <p>Before Stanford, I took AP Computer Science Principles and AP Computer Science A, earned my Java and Fusion 360 certifications, and took part in NASA’s Aerospace Scholars program. I also attended the UT Computer Science Academy for Women and the Girls Who Code Summer Immersion Program. Back in my freshman year of high school, online summer coding camps in Creative Coding with JavaScript and Java Basics laid the foundation for my programming journey.</p>
+            <p>My goal is to <strong>build tools that make people&rsquo;s lives easier</strong>, and to help more young women, especially those from underrepresented backgrounds, see themselves in technology.</p>
+            <p>Outside of coding, I enjoy helping my siblings with their studies, learning new design tools, and working on personal projects that blend technology and creativity.</p>
+          </div>
+
+          <div class="stack">
+            <article class="card">
+              <p class="card-label">Education</p>
+              <h3 class="card-title">Stanford University</h3>
+              <p>B.S. Computer Science, Minor in Electrical Engineering<br><span class="skill-level">Expected June 2029</span></p>
+              <p class="card-label">Relevant coursework</p>
+              <ul class="course-list">
+                <li><span class="course-code">CS 106A</span>Programming Methodology</li>
+                <li><span class="course-code">CS 106B</span>Programming Abstractions</li>
+                <li><span class="course-code">ENGR 40M</span>An Intro to Making: What is EE</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <p class="card-label">Technical skills</p>
+              <ul class="skill-list">
+                <li><span>Python</span><span class="skill-level">Intermediate</span></li>
+                <li><span>C++</span><span class="skill-level">Intermediate</span></li>
+                <li><span>HTML</span><span class="skill-level">Intermediate</span></li>
+                <li><span>Rust</span><span class="skill-level">Beginner</span></li>
+              </ul>
+              <p class="card-label">Also worked with</p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>CSS</li>
+                <li>p5.js</li>
+                <li>Fusion 360</li>
+                <li>YOLO</li>
+                <li>Telegram Bot API</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FUN FACTS ============ -->
+    <section class="section" aria-labelledby="facts-title">
+      <div class="container">
+        <div class="card">
+          <p class="card-label">Beyond the code</p>
+          <h2 class="card-title" id="facts-title">A few fun facts</h2>
+          <ul class="facts">
+            <li>I love building Telegram bots for fun.</li>
+            <li>I enjoy designing productivity tools to help students manage their time.</li>
+            <li>I&rsquo;m a fan of characters like My Melody and Rilakkuma.</li>
+            <li>I find joy in learning independently and sharing what I learn with others.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2 class="section-title" id="contact-title">Let&rsquo;s connect</h2>
+            <p class="lede">I&rsquo;m always happy to talk about software, robotics, or opportunities to learn and build.</p>
+            <p><a href="mailto:saponrodriguezj@gmail.com">saponrodriguezj@gmail.com</a><br><a href="mailto:jackie10@stanford.edu">jackie10@stanford.edu</a></p>
+          </div>
+          <div class="button-row">
+            <a class="button button-primary" href="mailto:saponrodriguezj@gmail.com">Email me <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/jacqueline-sapon-rodriguez-a10903311" rel="noopener noreferrer">LinkedIn</a>
+            <a class="button button-ghost" href="https://github.com/jacquelines11" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jacqueline Sapon Rodriguez</p>
+      <ul class="link-list">
+          <li><a href="mailto:saponrodriguezj@gmail.com">Email <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://github.com/jacquelines11" rel="noopener noreferrer">GitHub <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/jacqueline-sapon-rodriguez-a10903311" rel="noopener noreferrer">LinkedIn <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+        </ul>
+    </div>
+  </footer>
+</body>
 </html>

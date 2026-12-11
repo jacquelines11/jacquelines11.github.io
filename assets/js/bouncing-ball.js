@@ -1,3 +1,6 @@
+/* Bouncing ball: my p5.js sketch of a ball falling under gravity.
+   Shown running on jsp.html. Requires p5.js (assets/vendor/p5). */
+
 let y = 0;
 let speed=1;
 let gravity=0.2;

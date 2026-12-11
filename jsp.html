@@ -1,15 +1,107 @@
-<!DOCTYPE html>
-<html>
-<body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Bouncing Ball (p5.js) · Jacqueline Sapon Rodriguez</title>
+  <meta name="description" content="A p5.js sketch of a ball bouncing under gravity, with its source code.">
+  <link rel="canonical" href="https://jacquelines11.github.io/jsp.html">
+  <meta name="theme-color" content="#1d1015" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f1dde0" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bouncing Ball (p5.js) · Jacqueline Sapon Rodriguez">
+  <meta property="og:description" content="A p5.js sketch of a ball bouncing under gravity, with its source code.">
+  <meta property="og:url" content="https://jacquelines11.github.io/jsp.html">
+  <meta property="og:image" content="https://jacquelines11.github.io/assets/img/jacqueline-640.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sapon-pixel-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/vendor/p5/p5.min.js" defer></script>
+  <script src="assets/js/bouncing-ball.js" defer></script>
+  <script src="assets/js/demos/bouncing-ball-page.js" defer></script>
+</head>
+<body class="demo-page">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<h1>These are mini projects I've created with JavaScript</h1>
+  <!-- Site header: the same block is repeated on every page. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Jacqueline Sapon Rodriguez, home">
+        <svg viewBox="0 0 7 6" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z"/></svg>
+        <span>JSR</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="assets/Jacqueline-Sapon-Rodriguez-Resume.pdf">Résumé</a></li>
+        </ul>
+      </nav>
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-button nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
 
-<embed type="text/html" src="js1.js"  width="500" height="200">
-<embed type="text/html" src="js1.js"  width="500" height="200">
+  <main id="main">
+    <div class="container page-intro">
+      <a class="back-link" href="projects.html"><span class="arrow" aria-hidden="true">&larr;</span> All projects</a>
+      <p class="eyebrow">Browser project</p>
+      <h1 class="section-title">Bouncing Ball</h1>
+      <p class="lede">A mini project I made with JavaScript and p5.js: a ball falls under gravity and bounces, losing a little energy each time.</p>
+    </div>
+    <div class="container sketch-wrap">
+      <div>
+        <div id="sketch" aria-label="Animated bouncing ball" role="img"></div>
+        <div class="button-row">
+          <button class="button button-ghost" type="button" id="toggleSketch" aria-pressed="false" hidden>Pause</button>
+        </div>
+      </div>
+      <div>
+        <p class="card-label">The code</p>
+        <pre class="code-block"><code>let y = 0;
+let speed=1;
+let gravity=0.2;
 
+function setup() {
+  createCanvas(400, 400);
+}
 
-  < embed script src="js1.js" width="500" height="200">
+function draw() {
+  background(220);
+  ellipse(200,y,20,20);
+  y=y+speed;
+  speed=speed+gravity;
+  
+  if(y&gt;400){
+    speed= -0.96 * speed;
+    
+  }
+}</code></pre>
+      </div>
+    </div>
+  </main>
 
-
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jacqueline Sapon Rodriguez</p>
+      <ul class="link-list">
+          <li><a href="mailto:saponrodriguezj@gmail.com">Email <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://github.com/jacquelines11" rel="noopener noreferrer">GitHub <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/jacqueline-sapon-rodriguez-a10903311" rel="noopener noreferrer">LinkedIn <span class="arrow arrow-up" aria-hidden="true">&nearr;</span></a></li>
+        </ul>
+    </div>
+  </footer>
 </body>
 </html>
