@@ -1,21 +1,7 @@
-/* ==========================================================================
-   Jacqueline Sapon Rodriguez — site stylesheet
-   One stylesheet for every page. Sections:
-     1. Font + design tokens (palette, themes)
-     2. Base / reset
-     3. Layout helpers
-     4. Header + navigation
-     5. Buttons, tags, links
-     6. Home: hero + about
-     7. Cards (projects, experience, certificates)
-     8. Project demo pages
-     9. Footer
-    10. Motion + accessibility preferences
-   ========================================================================== */
 
-/* 1. Font + design tokens ------------------------------------------------- */
+/* 1. Font + design  */
 
-/* Pixel serif display font, built by tools/build-pixel-font.py (SIL OFL). */
+/* Pixel serif display font */
 @font-face {
   font-family: "Sapon Pixel Serif";
   src: url("../fonts/sapon-pixel-serif.woff2") format("woff2");
@@ -47,7 +33,7 @@
   --header-h: 64px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 
-  /* Light theme (default tokens) */
+  /* Light theme (default) */
   color-scheme: light;
   --bg: var(--wine-100);
   --bg-glow: rgba(166, 76, 97, .22);
