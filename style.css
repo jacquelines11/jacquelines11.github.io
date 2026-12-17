@@ -4,7 +4,7 @@
 /* Pixel serif display font */
 @font-face {
   font-family: "Sapon Pixel Serif";
-  src: url("../fonts/sapon-pixel-serif.woff2") format("woff2");
+  src: url("sapon-pixel-serif.woff2") format("woff2");
   font-display: swap;
 }
 
