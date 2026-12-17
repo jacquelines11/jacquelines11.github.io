@@ -461,7 +461,11 @@ a:hover .arrow-up { transform: translate(2px, -2px); }
 }
 .typed > * { grid-area: 1 / 1; }
 .typed-ghost { visibility: hidden; }
-.typed-text { white-space: pre; }
+.typed-line { white-space: pre; }
+
+.typed-ghost::after { content: "";
+display: inline-block; width: .3em;
+}
 
 .cursor {
   display: inline-block;
