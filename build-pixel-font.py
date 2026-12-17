@@ -27,7 +27,7 @@ CHARS = (
 )
 # Hand-tuned advance widths (in pixels) where the bitmap looks too loose.
 ADVANCE_OVERRIDES = {"’": 7, "‘": 7}
-OUT = Path(__file__).resolve().parent.parent / "assets/fonts/sapon-pixel-serif.woff2"
+OUT = Path(__file__).resolve().parent / "sapon-pixel-serif.woff2"
 
 
 def glyph_rows(face):
